@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo Jordan | JumpStreetStore</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#0f0f0f;
+  color:#fff;
+}
+
+header{
+  text-align:center;
+  padding:30px 20px;
+}
+
+.back{
+  display:inline-block;
+  margin-top:10px;
+  font-size:1.2rem;
+  color:#b400ff;
+  text-decoration:none;
+}
+
+.back:hover{
+  text-decoration:underline;
+}
+
+/* FILTROS */
+.filters{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  margin:30px 0;
+}
+
+.filters button{
+  background:#1c1c1c;
+  color:#fff;
+  border:2px solid #b400ff;
+  padding:10px 16px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.filters button:hover{
+  background:#b400ff;
+}
+
+/* GRID */
+.catalogo{
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(320px,1fr));
+  gap:30px;
+  padding:20px;
+}
+
+.card{
+  background:#1a1a1a;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 0 20px rgba(180,0,255,0.4);
+  transition:transform 0.3s ease;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:320px;
+  height:320px;
+  object-fit:cover;
+  border-radius:12px;
+  box-shadow:0 0 20px rgba(180,0,255,0.6);
+  cursor:pointer;
+}
+
+.card h3{
+  margin:15px 0 5px;
+  color:#b400ff;
+}
+
+.card p{
+  margin:0;
+  font-size:1.1rem;
+}
+
+/* VISOR IMAGEN GRANDE */
+#visor{
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.9);
+  justify-content:center;
+  align-items:center;
+  z-index:9999;
+}
+
+#visor img{
+  max-width:80%;
+  max-height:80%;
+  border-radius:15px;
+  box-shadow:0 0 40px rgba(180,0,255,0.9);
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  font-size:0.9rem;
+  color:#aaa;
+}
+
+.filters button.active{
+  background:#b400ff;
+  color:#000;
+  box-shadow:0 0 15px rgba(180,0,255,0.9);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>CATÁLOGO JORDAN</h1>
+  <a href="index.html" class="back">← Volver al inicio</a>
+</header>
+
+<!-- BOTONES FILTRO -->
+<div class="filters">
+  <button class="active" onclick="filtrar('all', this)">Todos</button>
+  <button onclick="filtrar('R3', this)">Jordan R3</button>
+  <button onclick="filtrar('R4', this)">Jordan R4</button>
+  <button onclick="filtrar('R5', this)">Jordan R5</button>
+  <button onclick="filtrar('R6', this)">Jordan R6</button>
+  <button onclick="filtrar('R11', this)">Jordan R11</button>
+  <button onclick="filtrar('R13', this)">Jordan R13</button>
+</div>
+<!-- PRODUCTOS -->
+<section class="catalogo">
+
+    <!-- JORDAN R3 -->
+  <div class="card R3">
+    <img src="img/imgR3/Jordan 3 UNC.png" onclick="verImagen(this)">
+    <h3>Jordan R3 UNC</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R3">
+    <img src="img/imgR3/Jordan R3 Balvin.png" onclick="verImagen(this)">
+    <h3>Jordan R3 Balvin Medellín Sunset</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R3">
+    <img src="img/imgR3/Jordan R3 Black Cat.png" onclick="verImagen(this)">
+    <h3>Jordan R3 Black Cat</h3>
+    <p>$60.000</p>
+  </div>
+  
+    <div class="card R3">
+    <img src="img/imgR3/Jordan R3 Medellín Sunset.png" onclick="verImagen(this)">
+    <h3>Jordan R3 Medellín Sunset</h3>
+    <p>$60.000</p>
+  </div>
+
+   <div class="card R3">
+    <img src="img/imgR3/Jordan R3 Pure Money.png" onclick="verImagen(this)">
+    <h3>Jordan R3 Pure Money</h3>
+    <p>$60.000</p>
+  </div>
+
+     <div class="card R3">
+    <img src="img/imgR3/Jordan R3 Rio.png" onclick="verImagen(this)">
+    <h3>Jordan R3 Rio</h3>
+    <p>$60.000</p>
+  </div>
+
+  <!-- JORDAN R4 -->
+  <div class="card R4">
+    <img src="img/imgR4/R4 black.Jpg" onclick="verImagen(this)">
+    <h3>Jordan R4 Black</h3>
+    <p>$60.000</p>
+  </div>
+
+  <div class="card R4">
+    <img src="img/imgR4/Jordan R4 White Cement.png" onclick="verImagen(this)">
+    <h3>Jordan R4 white Cement</h3>
+    <p>$60.000</p>
+  </div>
+
+  <div class="card R4">
+    <img src="img/imgR4/Jordan R4 University Blue.png" onclick="verImagen(this)">
+    <h3>Jordan R4 University Blue</h3>
+    <p>$60.000</p>
+  </div>
+
+  <div class="card R4">
+    <img src="img/imgR4/Jordan R4 SB Navy.png" onclick="verImagen(this)">
+    <h3>Jordan R4 SB Navy</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R4">
+    <img src="img/imgR4/Jordan R4 Red Thunder.png" onclick="verImagen(this)">
+    <h3>Jordan R4 Red Thunder</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R4">
+    <img src="img/imgR4/Jordan R4 Off-White.png" onclick="verImagen(this)">
+    <h3>Jordan R4 Off-White</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R4">
+    <img src="img/imgR4/Jordan R4 Military Black.png" onclick="verImagen(this)">
+    <h3>Jordan R4 Military Black</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R4">
+    <img src="img/imgR4/Jordan R4 Frozen.png" onclick="verImagen(this)">
+    <h3>Jordan R4 Frozen</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R4">
+    <img src="img/imgR4/Jordan R4 Fear.png" onclick="verImagen(this)">
+    <h3>Jordan R4 Fear</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R4">
+    <img src="img/imgR4/Jordan R4 Bred Reimagined.png" onclick="verImagen(this)">
+    <h3>Jordan R4 Bred Reimagined </h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R4">
+    <img src="img/imgR4/Jordan 4 Retro White Cement.png" onclick="verImagen(this)">
+    <h3>Jordan R4 White Cement</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R4">
+    <img src="img/imgR4/Jordan 4 Retro Royalty Black Gold.png" onclick="verImagen(this)">
+    <h3>Jordan R4 Royalty Black Gold</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R4">
+    <img src="img/imgR4/Jordan 4 Retro Pure Money White Metallic Silver.png" onclick="verImagen(this)">
+    <h3>Jordan R4 Pure Money White Metallic Silver</h3>
+    <p>$60.000</p>
+  </div>
+
+  <!-- JORDAN R5 -->
+  <div class="card R5">
+    <img src="img/imgR5/Jordan R5 Concord.png" onclick="verImagen(this)">
+    <h3>Jordan R5 Concord</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R5">
+    <img src="img/imgR5/Jordan R5 Metallic Black.png" onclick="verImagen(this)">
+    <h3>Jordan R5 Metallic Black</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R5">
+    <img src="img/imgR5/Jordan R5 Paris.png" onclick="verImagen(this)">
+    <h3>Jordan R5 Paris</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R5">
+    <img src="img/imgR5/Jordan R5 University Blue.png" onclick="verImagen(this)">
+    <h3>Jordan R5 University Blue</h3>
+    <p>60.000</p>
+  </div>
+
+  <!-- JORDAN R6 -->
+  <div class="card R6">
+    <img src="img/imgR6/Jordan R6 Carmine.png" onclick="verImagen(this)">
+    <h3>Jordan R6 Carmine</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R6">
+    <img src="img/imgR6/Jordan R6 Cool Grey Blanco.png" onclick="verImagen(this)">
+    <h3>Jordan R6 Cool Grey Blanco</h3>
+    <p>$60.000</p>
+  </div>
+
+      <div class="card R6">
+    <img src="img/imgR6/Jordan R6 Cool Grey Gris.png" onclick="verImagen(this)">
+    <h3>Jordan R6 Cool Grey Gris</h3>
+    <p>$60.000</p>
+  </div>
+
+      <div class="card R6">
+    <img src="img/imgR6/Jordan R6 Reverse Oreo.png" onclick="verImagen(this)">
+    <h3>Jordan R6 Reverse Oreo</h3>
+    <p>$60.000</p>
+  </div>
+
+  <!-- JORDAN R11 -->
+  <div class="card R11">
+    <img src="img/imgR11/Jordan R11 Bred.png" onclick="verImagen(this)">
+    <h3>Jordan R11 Bred</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R11">
+    <img src="img/imgR11/Jordan R11 Cap And Grown.png" onclick="verImagen(this)">
+    <h3>Jordan R11 Cap And Grown</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R11">
+    <img src="img/imgR11/Jordan R11 Concord.png" onclick="verImagen(this)">
+    <h3>Jordan R11 Concord</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R11">
+    <img src="img/imgR11/Jordan R11 Jubilee.png" onclick="verImagen(this)">
+    <h3>Jordan R11 Jubilee</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R11">
+    <img src="img/imgR11/Jordan Retro 11 Cherry Rojo Blanco.png" onclick="verImagen(this)">
+    <h3>Jordan R11 Cherry Rojo Blanco</h3>
+    <p>$60.000</p>
+  </div>
+
+  <!-- JORDAN R13 -->
+  <div class="card R13">
+    <img src="img/imgR13/Air Jordan 13 Retro Navy.png" onclick="verImagen(this)">
+    <h3>Jordan R13 Navy</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R13">
+    <img src="img/imgR13/Jordan R13 Black Cat.png" onclick="verImagen(this)">
+    <h3>Jordan R13 Black Cat</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R13">
+    <img src="img/imgR13/Jordan R13 He Got Game.png" onclick="verImagen(this)">
+    <h3>Jordan R13 He Got Game</h3>
+    <p>$60.000</p>
+  </div>
+
+    <div class="card R13">
+    <img src="img/imgR13/Jordan R13 Rojo Flint.png" onclick="verImagen(this)">
+    <h3>Jordan R13 Rojo Flint</h3>
+    <p>$60.000</p>
+  </div>
+
+
+</section>
+
+<!-- VISOR -->
+<div id="visor" onclick="cerrarImagen()">
+  <img id="imgGrande">
+</div>
+
+<footer>
+© 2025 JumpStreetStore • Santiago, Chile
+</footer>
+
+<script>
+function filtrar(tipo, boton){
+  const cards = document.querySelectorAll('.card');
+  const botones = document.querySelectorAll('.filters button');
+
+  cards.forEach(card=>{
+    card.style.display =
+      (tipo === 'all' || card.classList.contains(tipo))
+      ? 'block'
+      : 'none';
+  });
+
+  botones.forEach(b => b.classList.remove('active'));
+  boton.classList.add('active');
+}
+
+function verImagen(img){
+  document.getElementById("imgGrande").src = img.src;
+  document.getElementById("visor").style.display = "flex";
+}
+
+function cerrarImagen(){
+  document.getElementById("visor").style.display = "none";
+}
+</script>
+
+
+</body>
+</html>
